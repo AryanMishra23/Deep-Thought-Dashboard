@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Thought Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="logo.svg" alt="Deep Thought Logo">
+        </div>
+        <div class="nav-icons">
+            <div class="icon-circle"><i class="fas fa-home"></i></div>
+            <div class="icon-circle"><i class="fas fa-tools"></i></div>
+            <div class="icon-circle"><i class="fas fa-bell"></i></div>
+            <div class="profile-pic"><img src="Profile.png" alt=""></div>
+            <div class="more-options"><i class="fas fa-ellipsis-v"></i></div>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+
+        <aside class="sidebar collapsed" id="sidebar">
+            <div class="sidebar-header">
+
+                <span class="title-text">Journey Board</span>
+                <i class="fas fa-arrow-circle-right" id="toggle-btn"></i>
+            </div>
+            <div class="collapsed-indicator">1</div>
+            <div class="sidebar-content">
+                <ul>
+                    <li><strong>Explore the world of management</strong></li><br>
+                    <li>Technical Project Management</li>
+                    <li>Threadbuild</li>
+                    <li>Structure your pointers</li>
+                    <li>4SA Method</li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="content-area">
+            <div class="content-header">
+                <h1>Technical Project Management</h1>
+                <button class="submit-btn">Submit task</button>
+            </div>
+
+            <div class="task-description">
+                <h3>Explore the world of management</h3>
+                <p>As a project manager, you play an important role in leading a project through initiation, planning,
+                    execution, monitoring, controlling and completion. How do you want to manage each and every step of
+                    your life?</p>
+            </div>
+
+            <div class="asset-grid">
+                <article class="asset-card">
+                    <div class="card-header"><span></span> Technical Project Management <i
+                            class="fas fa-info-circle"></i></div>
+                    <div class="card-body">
+                        <p class="description"><strong>Description:</strong> Story of Alignment Scope of Agility
+                            Specific Accountable Staggering Approach</p>
+                        <div class="video-placeholder">
+                            <iframe width="100%" height="200" src="https://www.youtube.com/embed/Naoj5pMv6A4?si=4N7ejqgmUcdg2R4-" title="YouTube video player" ></iframe></iframe>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="asset-card">
+                    <div class="card-header">Threadbuild <i class="fas fa-info-circle"></i></div>
+                    <div class="card-body">
+                        <p class="description"><strong>Description:</strong> Watch the video and threadbuild, and jot
+                            out key threads while watching the video.</p>
+                        <div class="thread-section">
+                            <div class="thread-inputs">
+                                <div class="input-box"><label>Sub thread 1</label><br><textarea
+                                        placeholder="Enter Text here"></textarea></div>
+                                <div class="input-box"><label>Sub Interpretation 1</label><br><textarea
+                                        placeholder="Enter Text here"></textarea></div>
+                            </div>
+                            <button class="add-subthread">+ Sub-thread</button><br><span>Summary for Thread A</span><br>
+                            <textarea class="summary-box" placeholder="Enter your text here"></textarea>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="asset-card">
+                    <div class="card-header">
+                        <span>Structure your Pointers</span>
+                        <i class="fas fa-info-circle"></i></span>
+                    </div>
+                    <div class="card-content">
+                        <p class="description"><strong>Description :</strong> Write a 300 - 400 word article from your
+                            thread. Publish your understanding and showcase your understanding to the entire world</p>
+
+                        <div class="input-group">
+                            <label>Title</label><br>
+                            <input type="text" class="title-input">
+                        </div><br>
+
+                        <div class="input-group">
+                            <label>Content</label>
+                            <div class="text-editor">
+                                <div class="editor-toolbar">
+                                    <span>File Edit View Insert Format Tools Table Help</span>
+                                    <div class="toolbar-icons">↩ ↪ ⤢ ⤡ Paragraph ...</div>
+                                </div>
+                                <textarea class="editor-area"></textarea>
+                            </div>
+                        </div>
+                </article>
+
+                <article class="asset-card">
+                    <div class="card-header">4SA Method <i class="fas fa-info-circle"></i></div>
+                    <div class="card-body">
+                        <p class="description">
+                            <strong>Description:</strong> To Explore more
+
+                        </p>
+
+                        <div class="accordion">
+                            <img src=" upward-arrow.png" id="upward-arrow" alt="">
+                            Introduction
+                        </div>
+                        <h6>The 4SA Method, How to bring an idea into progress?</h6>
+                        <div class="see">See More</div>
+
+                        <div class="accordion">
+                            <img src=" upward-arrow.png" id="upward-arrow" alt="">
+                            Thread A
+                        </div>
+                        <h6>How are you going to develop your strategy?</h6>
+                        <div class="see">See More</div>
+
+                        <div class="accordion">Example 1</div>
+                        <h6>You have a concept , How will you put into progress?</h6>
+
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <div class="notice-board-tab">
+            <i class="fas fa-times"></i><br><br>
+            <span>N<br>o<br>t<br>i<br>c<br>e <br><br>B<br>o<br>a<br>r<br>d </span>
+        </div>
+
+        <div class="fab-group">
+            <div class="fab">?</div>
+            <div class="fab"><i class="fas fa-users"></i></div>
+            <div class="fab"><i class="fas fa-calendar-alt"></i></div>
+        </div>
+    </main>
+
+</body>
+<script src="script.js"></script>
+
+</html>
